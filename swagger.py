@@ -3,7 +3,7 @@ import requests
 # Swagger JSON URL
 swagger_url = "http://petstore.swagger.io/v2/swagger.json"
 
-# Download JSON
+# Download JSON file
 response = requests.get(swagger_url)
 
 # Check response status
